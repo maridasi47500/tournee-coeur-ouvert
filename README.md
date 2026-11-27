@@ -1,5 +1,6 @@
 Tournée Cœur Ouvert
-
+- la fille s'inscrit à toute les commuanutés pygirl, danjango girls pour la programmation, et les communauté de musique/ composition pour femme
+- des gens doivent faire un projet/du sport ensemble (un projet de voyage)
 Un projet musical et narratif pour faire aimer la musique, et ceux qui la font.
 
 ---
