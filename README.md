@@ -1,5 +1,7 @@
 Tournée Cœur Ouvert
 - la fille s'inscrit à toute les commuanutés pygirl, danjango girls pour la programmation, et les communauté de musique/ composition pour femme
+- il ont nu repertoire de gens à visiter
+- il mangent du poisson pres des cotes
 - des gens doivent faire un projet/du sport ensemble (un projet de voyage)
 Un projet musical et narratif pour faire aimer la musique, et ceux qui la font.
 
